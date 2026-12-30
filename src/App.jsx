@@ -518,13 +518,6 @@ Return valid JSON with exactly four fields:
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
-              systemInstruction: {
-                parts: [
-                  {
-                    text: `Read the user's ${selectedLang} text aloud directly in natural native ${selectedLang} pronunciation. Speak ONLY the provided text—do not add any introductory phrase, translation, or commentary.`
-                  }
-                ]
-              },
               contents: [
                 {
                   parts: [{ text: cleanIn }]
