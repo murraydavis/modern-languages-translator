@@ -436,6 +436,8 @@ Return valid JSON with exactly four fields:
             ],
             generationConfig: {
               temperature: 0.2,
+              maxOutputTokens: 16384,
+              thinkingConfig: { thinkingBudget: 0 },
               responseMimeType: "application/json",
               responseSchema: {
                 type: "OBJECT",
